@@ -47,13 +47,9 @@ A `build_tree` function was implemented to take a "pile" (stack) and cenvert it 
 # Task 5
 Depth First Search (dfs) and Breadth Fist Search (bfs) algorithms were implemented for the Tree structure used in Task4.
 
-Depth First Search:
-
-![Depth First Search](./task5_dfs.png)
-
-Breadth First Search:
-
-![Breadth First Search](./task5_bfs.png)
+| Depth First Search | Breadth First Search |
+|------------------------|--------------------------|
+| ![](./task5_dfs.png)    | ![](./task5_bfs.png)     |
 
 # Task 6
 * Greedy is much faster (O(n log n))
